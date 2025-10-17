@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WIS Project - Products</title>
+    <link rel="stylesheet" href="products.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anta&family=Jacquard+12+Charted&family=Jersey+25&display=swap" rel="stylesheet"></head>
+  </head>
+  <body>
+    <!-- BEGIN CODE HERE -->
+    <header class="Header">
+     <body>
+      <div class = "Logo">
+      <img src="logo.png" alt="Logo" title="Homepage Logo" width="250" height="58">
+      </div>
+      <div class = "Home_container">
+        <a href="homepage.html" target="_self"><h1>Home</h1></a>
+      </div>
+      <div class = "Products_container">
+        <h1>Products</h1>
+      </div>
+     </body>
+    </header>
+
+    <div class="Frame4">
+      <h3 class="Search_text">Search a product:</h3>
+      <!-- Add an ID to the form for easier JavaScript handling -->
+      <form id="searchForm" class="Search_bar">
+          <input type="text" id="searchInput" name="query" placeholder="Input for search...">
+          <button type="button" onclick="searchButtonOnClick()">Search</button>
+      </form>
+      <h3 class="Results">Results:</h3>
+      <table class="Result_table">
+          <thead>
+              <tr>
+                  <th><h6>ID</h6></th>
+                  <th><h6>Name</h6></th>
+                  <th><h6>Production year</h6></th>
+                  <th><h6>Price</h6></th>
+                  <th><h6>Color</h6></th>
+                  <th><h6>Size</h6></th>
+              </tr>
+          </thead>
+          <tbody id="resultsBody">
+              <!-- Dynamic search results will be added here -->
+          </tbody>
+      </table>
+  </div>
+
+  <div class="Frame5">
+    <h3>Add a Product:</h3>
+    <form id="productForm" class="Add_product">
+        <!-- Remove ID input if IDs are assigned automatically by the server -->
+        <input type="text" id="productName" class="inputText" placeholder="Name">
+        <input type="text" id="productProductionYear" class="inputText" placeholder="Production year">
+        <input type="text" id="productPrice" class="inputText" placeholder="Price">
+        <input type="text" id="productColor" class="inputText" placeholder="Color">
+        <input type="text" id="productSize" class="inputText" placeholder="Size">
+        <button type="submit">Save</button>
+    </form>
+</h3>
+</div>
+
+
+    <footer height="100">
+        <div class = "Footer_container">
+          <h4>Markos Nakos Aem: 4250 Riza Mousollari Aem: 4293</h4>
+        </div>
+    </footer>
+    <!-- END CODE HERE -->
+    <script src="products.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
+  </body>
+</html>
